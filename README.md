@@ -245,8 +245,14 @@ Through this project, I gained practical experience in:
 - React hooks and frontend-backend integration.
 - Building and running multiple independent services.
 
-## Author
+👩‍💻 Developer
 
-**Kavya Jetagikar**
+Kavya Jetagikar
 
-GitHub: [Kavya Jetagikar](https://github.com/Kavyajetagikar)
+B.E. Computer Science and Engineering
+
+Technologies: Java | Spring Boot | React.js | MySQL | REST APIs
+
+GitHub: https://github.com/Kavyajetagikar
+
+⭐ If you find this project interesting, feel free to explore the repository!
